@@ -3008,5 +3008,25 @@
     "clones": 0,
     "clones_unique": 0,
     "stars": 0
+  },
+  {
+    "date": "2026-12-02",
+    "downloads_dmg": null,
+    "downloads_zip": null,
+    "views": 0,
+    "views_unique": 0,
+    "clones": 4,
+    "clones_unique": 3,
+    "stars": null
+  },
+  {
+    "date": "2026-12-03",
+    "downloads_dmg": 39,
+    "downloads_zip": 18,
+    "views": 0,
+    "views_unique": 0,
+    "clones": 0,
+    "clones_unique": 0,
+    "stars": 0
   }
 ]
